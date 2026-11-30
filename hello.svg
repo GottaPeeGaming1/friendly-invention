@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xhtml="http://www.w3.org/1999/xhtml"
+     width="800" height="600">
+
+  <foreignObject width="800" height="600">
+    <xhtml:div>
+      <xhtml:h1>Hello!</xhtml:h1>
+      <xhtml:p>My website is working!</xhtml:p>
+    </xhtml:div>
+  </foreignObject>
+
+</svg>
